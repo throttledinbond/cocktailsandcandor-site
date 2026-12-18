@@ -58,9 +58,9 @@ body{background:var(--bg);color:var(--bone);font-family:var(--body);-webkit-font
   background:radial-gradient(ellipse at 50% 70%,#2a1d12 0%,var(--bg) 62%)}
 .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(180deg,rgba(10,10,10,0),var(--bg));pointer-events:none}
 .hp{position:absolute;top:0;bottom:16%;width:min(56%,640px);background-size:cover;background-repeat:no-repeat}
-.hl{left:max(0px,calc(50% - 600px));background-image:url(/img/hero-david.jpg);background-position:45% top;
+.hl{left:max(0px,calc(50% - 600px));background-image:url(/img/hero-david.jpg);background-position:100% top;background-size:116% auto;
   -webkit-mask-image:linear-gradient(180deg,#000 55%,transparent),linear-gradient(90deg,transparent,#000 16%,#000 70%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,#000 55%,transparent),linear-gradient(90deg,transparent,#000 16%,#000 70%,transparent);mask-composite:intersect}
-.hr{right:max(0px,calc(50% - 600px));background-image:url(/img/hero-amy.jpg);background-position:38% 18%;
+.hr{right:max(0px,calc(50% - 600px));background-image:url(/img/hero-amy.jpg);background-position:5% top;background-size:121.4% auto;
   -webkit-mask-image:linear-gradient(180deg,#000 55%,transparent),linear-gradient(270deg,transparent,#000 16%,#000 70%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,#000 55%,transparent),linear-gradient(270deg,transparent,#000 16%,#000 70%,transparent);mask-composite:intersect}
 .hc{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;
   padding-block:0 52px;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
@@ -73,7 +73,7 @@ body{background:var(--bg);color:var(--bone);font-family:var(--body);-webkit-font
 .watch:hover,.watch:focus-visible{background:#fff;outline:none}
 .hosts-line{margin:2px 0 0;font-family:var(--type);font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
 .hosts-line a{color:var(--bone);text-decoration:none;border-bottom:1px dashed var(--dash)}
-@media (max-width:640px){.hero{min-height:auto;padding-top:46vw}.hp{bottom:auto;height:118vw;width:58%}.hl{left:0;-webkit-mask-image:linear-gradient(180deg,#000 60%,transparent),linear-gradient(90deg,#000 70%,transparent);mask-image:linear-gradient(180deg,#000 60%,transparent),linear-gradient(90deg,#000 70%,transparent)}.hr{right:0;-webkit-mask-image:linear-gradient(180deg,#000 60%,transparent),linear-gradient(270deg,#000 70%,transparent);mask-image:linear-gradient(180deg,#000 60%,transparent),linear-gradient(270deg,#000 70%,transparent)}.disc{width:74vw}.hc{padding-bottom:40px}}
+@media (max-width:640px){.hero{min-height:auto;padding-top:46vw}.hp{bottom:auto;height:100vw;width:58%}.hl{left:0;-webkit-mask-image:linear-gradient(180deg,#000 45%,transparent 78%),linear-gradient(90deg,#000 70%,transparent);mask-image:linear-gradient(180deg,#000 45%,transparent 78%),linear-gradient(90deg,#000 70%,transparent)}.hr{right:0;-webkit-mask-image:linear-gradient(180deg,#000 45%,transparent 78%),linear-gradient(270deg,#000 70%,transparent);mask-image:linear-gradient(180deg,#000 45%,transparent 78%),linear-gradient(270deg,#000 70%,transparent)}.disc{width:74vw}.hc{padding-bottom:40px}}
 .kicker{font-family:var(--type);font-size:14px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);margin:0}
 h1{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(40px,7vw,72px);line-height:1;margin:10px 0 0;letter-spacing:.01em}
 .rule{width:min(420px,80vw);height:1.5px;background-image:repeating-linear-gradient(90deg,var(--dash) 0 6px,transparent 6px 10px)}
